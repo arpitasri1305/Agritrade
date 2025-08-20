@@ -1,0 +1,31 @@
+/* Glossy green gradient nav bar */
+nav {
+  background: linear-gradient(90deg, #184c3a, #2ca66f, #1e7f56);
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 50%), 
+                    linear-gradient(90deg, #184c3a, #2ca66f, #1e7f56);
+  background-blend-mode: overlay;
+  color: black;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Navigation links */
+.navLinkButton {
+  color: #000 !important; /* solid black text */
+  text-decoration: none !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+  padding: 8px 18px;
+  border-radius: 24px;
+  transition: background 0.2s, color 0.2s;
+  background: transparent;
+  opacity: 1;
+}
+
+.navLinkButton:hover,
+.navLinkButton:focus {
+  background: rgba(0, 0, 0, 0.1); /* soft black overlay on hover */
+  color: #000 !important; /* stays black */
+}

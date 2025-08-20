@@ -1,0 +1,94 @@
+{
+  "roles": [
+    {
+      "id": "eb3d",
+      "names": "farmer"
+    },
+    {
+      "id": "78c7",
+      "names": "mercant"
+    }
+  ],
+  "users": [
+    {
+      "id": "efdc",
+      "firstName": "Riya",
+      "lastName": "chau",
+      "email": "riya@gmail.com",
+      "password": "softpro",
+      "phone": "1234567890",
+      "role": "farmer",
+      "createdAt": "2025-08-11T18:54:01.855Z"
+    },
+    {
+      "id": "01cb",
+      "firstName": "raunit",
+      "lastName": "Gupta",
+      "email": "raunit@gmail.com",
+      "password": "softpro",
+      "phone": "2345678901",
+      "role": "farmer",
+      "createdAt": "2025-08-11T19:09:18.447Z"
+    },
+    {
+      "id": "7526",
+      "firstName": "Sudhanshu",
+      "lastName": "kumar",
+      "email": "s@gmail.com",
+      "password": "softpro",
+      "phone": "2345678901",
+      "role": "merchant",
+      "createdAt": "2025-08-11T19:12:03.056Z"
+    },
+    {
+      "id": "3367",
+      "firstName": "Rj",
+      "lastName": "devil",
+      "email": "r@gmail.com",
+      "password": "softpro",
+      "phone": "2345678901",
+      "role": "farmer",
+      "createdAt": "2025-08-11T19:17:26.701Z"
+    },
+    {
+      "id": "6d71",
+      "firstName": "utkarsh",
+      "lastName": "gupta",
+      "email": "u@gmail.com",
+      "password": "utkarsh",
+      "phone": "2345678901",
+      "role": "farmer",
+      "createdAt": "2025-08-12T04:06:42.183Z"
+    },
+    {
+      "id": "2891",
+      "firstName": "f",
+      "lastName": "LATA",
+      "email": "tanmaygupta0918@gmail.com",
+      "password": "softpro",
+      "phone": "123456789",
+      "role": "farmer",
+      "createdAt": "2025-08-12T04:47:15.523Z"
+    },
+    {
+      "id": "9e2e",
+      "firstName": "lav",
+      "lastName": "kush",
+      "email": "l@gmail.com",
+      "password": "softpro",
+      "phone": "1234567890",
+      "role": "merchant",
+      "createdAt": "2025-08-12T06:13:38.905Z"
+    },
+    {
+      "id": "2f77",
+      "firstName": "Riya",
+      "lastName": "chau",
+      "email": "t@gmail.com",
+      "password": "softpro",
+      "phone": "1234567890",
+      "role": "merchant",
+      "createdAt": "2025-08-12T16:33:08.048Z"
+    }
+  ]
+}                                                             
